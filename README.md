@@ -2,7 +2,7 @@
 
 I'm Afnan vm, an aspiring Industrial Automation Engineer and Electronics and Communication Engineering (ECE) graduate.My focus areas include PLC programming, Siemens TIA Portal, HMI, SCADA, electrical control systems, and industrial instrumentation. I am continuously developing my technical skills through hands-on projects, simulations, and practical learning, with the ambition of becoming a skilled Automation Engineer and contributing to intelligent industrial systems.
 
-<a href="www.linkedin.com/in/afnan-vm"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/afnan-vm/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <details>
   <summary>More about me</summary>
