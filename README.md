@@ -78,7 +78,7 @@ I'm Afnan vm, an aspiring Industrial Automation Engineer and Electronics and Com
 | **Project**      | **Description**                                                                                  |
 |-------------------|--------------------------------------------------------------------------------------------------|
 | **[PLC Ladder Logic Fundamentals & Combinational Logic](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-)**    | Hands-on PLC programming exercises using OpenPLC Editor, covering Ladder Logic fundamentals, NO/NC contacts, Boolean logic gates, conditional output control, multi-input combinational logic, simulation, and debugging. Focused on building practical skills in Industrial Automation and Control Systems. |
-| **[Project 2](https://github.com/)**    | Short Description |
+| **[PLC-Latching-and-Memory-Bits](https://github.com/afnan-v-m/PLC-Latching-and-Memory-Bits)**    | Practical PLC programming exercises using OpenPLC Editor, focusing on latching circuits, memory bits, self-holding logic, selective output retention, conditional output switching, simulation, and debugging for industrial automation applications. |
 | **[Project 3](https://github.com/)**    | Short Description | 
 
 ---
